@@ -1,2 +1,2 @@
 networkx
-pytest
+pytest<9
