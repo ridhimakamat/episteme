@@ -1,0 +1,23 @@
+{
+  "topological_space": {},
+  "metric_space": {
+    "parents": [
+      "topological_space"
+    ],
+    "facts": [
+      "metrizable",
+      "hausdorff",
+      "first_countable"
+    ]
+  },
+  "function_on_closed_interval": {},
+  "commutative_ring": {},
+  "group": {},
+  "finite_group": {
+    "parents": [
+      "group"
+    ]
+  },
+  "complex_square_matrix": {},
+  "structures": {}
+}
